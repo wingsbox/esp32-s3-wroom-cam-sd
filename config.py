@@ -120,12 +120,12 @@ WIFI_TIMEOUT_MS = 10000
 # 注意：录音/回环仍用 16kHz/MONO，切歌/播放前会重建 I2S1。
 MUSIC_HOST      = "192.168.31.77"
 MUSIC_PORT      = 8123
-MUSIC_PATH      = "/audio24"        # 24k/单声道/16bit 裸 PCM（用户指定）
+MUSIC_PATH      = "/audio.mono"     # 48k/单声道/16bit 裸 PCM（v2 非阻塞抗卡顿，96KB/s）
 MUSIC_CODEC     = "pcm"             # "pcm"=裸16bit直通（零解码）/ "ulaw"=设备端查表解码（占GIL拖垮播放，已弃用）
-MUSIC_SR        = 24000             # 服务端 PCM 采样率（I2S 重配成 24k mono）
+MUSIC_SR        = 48000             # 服务端 PCM 采样率（I2S 重配成 48k mono）
 MUSIC_CH        = 1                 # 单声道
 MUSIC_BITS      = 16
-MUSIC_CHUNK     = 4800              # 每块 16bit 字节数（24k*1ch*2B=48KB/s，100ms=4800B，直接灌 I2S 无需解码）
+MUSIC_CHUNK     = 9600              # 每块 16bit 字节数（48k*1ch*2B=96KB/s，100ms=9600B，直接灌 I2S 无需解码）
 MUSIC_Q_CHUNKS  = 20                # PCM 队列深度：20 块≈2 秒抖动缓冲
 MUSIC_IBUF      = 60000             # 音乐模式 I2S DMA 缓冲（≈300ms）。实测 96000 可用、
                                     # 192000 会 ENOMEM；60000 稳妥且缓冲充足。
