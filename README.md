@@ -10,13 +10,14 @@
 
 | 路径 / Path | 说明 / Description |
 |---|---|
-| `*.py` (根目录 / root) | 当前工作副本（最新版）/ Current working copy (latest) |
+| `*.py` (根目录 / root) | 当前工作副本 = v3.0 / Current working copy (= v3.0) |
 | `v1.0/` | v1.0 版本快照 / v1.0 snapshot |
 | `v2-irq/` | v2 中断实验版快照 / v2 IRQ experiment snapshot |
 | `v2.0/` | v2.0 稳定版快照 / v2.0 stable snapshot |
+| `v3.0/` | **v3.0 最新版快照 / v3.0 latest snapshot** |
 
-三个版本快照保留完整迭代历史，根目录为当前工作副本。版本间主要差异：`v1.0` 与 `v2.0` 的 `music.py` 不同；`v2-irq` 与 `v2.0` 仅 `config.py` 不同。
-Three snapshots preserve the full iteration history; root is the working copy. Key differences: `v1.0` vs `v2.0` differ in `music.py`; `v2-irq` vs `v2.0` differ only in `config.py`.
+四个版本快照保留完整迭代历史，根目录为当前工作副本（与 v3.0 一致）。版本间主要差异：`v1.0` 与 `v2.0` 的 `music.py` 不同；`v2-irq` 与 `v2.0` 仅 `config.py` 不同；`v2.0` 与 `v3.0` 仅 `config.py` 不同。
+Four snapshots preserve the full iteration history; root is the working copy (identical to v3.0). Key differences: `v1.0` vs `v2.0` differ in `music.py`; `v2-irq` vs `v2.0` differ only in `config.py`; `v2.0` vs `v3.0` differ only in `config.py`.
 
 ---
 
